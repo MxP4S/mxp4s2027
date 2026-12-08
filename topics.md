@@ -55,7 +55,7 @@ Unless otherwise stated, submission and review deadlines are interpreted as **An
 
 ## Paper submission review process
 
-Please submit papers through the [IPDPS Linklings submission system](https://ssl.linklings.net/).
+Please submit papers through the [IPDPS Linklings submission system](https://ssl.linklings.net/conferences/ipdps/).
 
 - Submissions will be handled through the IPDPS Linklings system.
 - Accepted papers will appear in the IPDPS workshop proceedings

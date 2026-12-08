@@ -53,9 +53,11 @@ MxP4S 2027 will be a **half-day, in-person workshop** held in conjunction with t
 
 Unless otherwise stated, submission and review deadlines are interpreted as **Anywhere on Earth (AoE, UTC-12)**. Dates and times will be updated if the final IPDPS schedule or publication process requires a change.
 
-## Submission and review process
+## Paper submission review process
 
-- Submissions will be handled through the IPDPS Linklings system. The submission link will be posted when it becomes available.
+Please submit papers through the [IPDPS Linklings submission system](https://ssl.linklings.net/).
+
+- Submissions will be handled through the IPDPS Linklings system.
 - Accepted papers will appear in the IPDPS workshop proceedings
 - At least one author of each accepted paper must register for IPDPS 2027 and present the work in person.
 - The required paper format, page limit, and detailed submission instructions will be posted after they are confirmed with IPDPS.

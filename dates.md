@@ -7,8 +7,8 @@ title: Important Dates
 
 ## Workshop schedule
 
-- **Date:** T.B.D.
-- **Time:** T.B.D.
+- **Date:**  June 2, 2027
+- **Time:** Morning
 - **Location:** T.B.D.
 
 The workshop date, time, and location will be updated after the final IPDPS 2027 workshop schedule is confirmed.

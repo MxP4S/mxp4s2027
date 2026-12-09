@@ -56,7 +56,7 @@ Unless otherwise stated, submission and review deadlines are interpreted as **An
 ## Paper submission review process
 
 Please submit papers through the [IPDPS Linklings submission system](https://ssl.linklings.net/conferences/ipdps/).
-Workshop Specific submission link [MxP4s 2027](https://shorturl.at/XaWMv)
+Workshop Specific submission link [MxP4S 2027](https://shorturl.at/XaWMv)
 - Submissions will be handled through the IPDPS Linklings system.
 - Accepted papers will appear in the IPDPS workshop proceedings
 - At least one author of each accepted paper must register for IPDPS 2027 and present the work in person.
